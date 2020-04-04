@@ -10,7 +10,7 @@
 
 **Programm**
 
-* Pycharmi installimine
+* [Pycharmi installimine](https://github.com/kodasma/Scrapy/wiki/Pycharmi-installimine)
 
 * Kraapija loomine
 
