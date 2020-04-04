@@ -2,7 +2,7 @@
 
 * [Veebi koorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
 
-* Scrapy
+* [Scrapy](https://github.com/kodasma/Scrapy/wiki/Scrapy)
 
 * Robots.txt
 
