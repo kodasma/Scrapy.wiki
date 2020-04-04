@@ -1,3 +1,6 @@
-## Mis on veebi koorimine?
+## Mis on veebikoorimine?
 
-Veebi koorimine või veebi kraapimine tuleb inglise keelsest mõistest _web scraping_.
+Veebikoorimine või veebikraapimine tuleb inglise keelsest mõistest _web scraping_. Kõige üldisemas mõttes saab veebi koormiseks nimetatada veebist vajalike andmete hankimist. Sellegi poolest, kui rääkida veebikoorimisest, siis peetakse eelkõige silmas automatiseeritult veebisaidilt struktureerimata andmete muutmist struktureeritud andmeteks, nende puhastamist ja salvestamist.
+
+Kuna andmed on üks tähtsamaid varasid, siis kasutatakse veebikoorimist sõltuvalt kontekstist väga laialdaselt. Näiteks kõikvõimalike veebilehtede otsingumootorid töötavad veebikoorimise näol.
+
