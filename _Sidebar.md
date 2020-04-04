@@ -1,6 +1,6 @@
 # Materjal
 
-* [Veebi koorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
+* [Veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
 
 * [Scrapy](https://github.com/kodasma/Scrapy/wiki/Scrapy)
 
