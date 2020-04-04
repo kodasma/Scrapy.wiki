@@ -6,7 +6,7 @@
 
 * [Scrapy](https://github.com/kodasma/Scrapy/wiki/Scrapy)
 
-* Robots.txt
+* [Robots.txt](https://github.com/kodasma/Scrapy/wiki/Robots.txt)
 
 **Programm**
 
