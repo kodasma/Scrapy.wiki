@@ -1,6 +1,6 @@
 # Materjal
 
-Sissejuhatus
+**Sissejuhatus**
 
 * [Veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
 
@@ -8,7 +8,7 @@ Sissejuhatus
 
 * Robots.txt
 
-Programm
+**Programm**
 
 * Pycharmi installimine
 
