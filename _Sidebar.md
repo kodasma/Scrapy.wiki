@@ -5,3 +5,19 @@
 * Scrapy
 
 * Robots.txt
+
+* Pycharmi installimine
+
+* Kraapija loomine
+
+* Andmete salvestamine
+
+* Mitmelt lehelt kraapimine
+
+* Lehele sisselogimine
+
+* Tervikliku programmi loomine Amazonist kraapimiseks
+
+* User-Agent
+
+* Proxies
