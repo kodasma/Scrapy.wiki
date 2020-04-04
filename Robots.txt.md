@@ -5,4 +5,4 @@
 Aastal 1994 avaldati protokoll, mida kutsuti **_Robots Exclusion Standard Protocol(REP)_**'ks. Selle protokolliga lepiti kokku reegel, et kõik otsingumootori veebikoorijad peavad esimese asjana otsima robots.txt faili. Et fail töötaks ja veebikoorijad sellega arvestaks, peab ta asuma juurkataloogis. Tuleb ka tähele panna, et robots.txt failinimi peab olema väiketähtedes. Suureb otsingumootorid nagu Bing, Yahoo ja Google jälgivad ilusti kõikide lehekülgede etteantud reegleid.
 
 ***
-**Tutvus tehtud, asume asja kallale:** [Pycharmi installimine]()
+**Tutvus tehtud, asume asja kallale:** [Pycharmi installimine](https://github.com/kodasma/Scrapy/wiki/Pycharmi-installimine)
