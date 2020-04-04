@@ -95,4 +95,4 @@ Näeme, et **_next_page_** väärtuseks määratakse **_css_** selektori vastus,
 ***
 
 
-**Edasi:** [Robots.txt]()
+**Edasi:** [Robots.txt](https://github.com/kodasma/Scrapy/wiki/Robots.txt)
