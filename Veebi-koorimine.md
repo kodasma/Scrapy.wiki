@@ -4,5 +4,5 @@ Veebikoorimine või veebikraapimine tuleb inglise keelsest mõistest _web scrapi
 
 Kuna andmed on üks tähtsamaid varasid, siis kasutatakse veebikoorimist sõltuvalt kontekstist väga laialdaselt. Näiteks kõikvõimalike veebilehtede otsingumootorid töötavad veebikoorimise näol.
 
--Järgmiseks-: Mis on [Scrapy]()?
+**Järgmiseks:** Mis on [Scrapy]()?
 
