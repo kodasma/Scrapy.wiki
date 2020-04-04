@@ -92,5 +92,7 @@ Näeme, et **_next_page_** väärtuseks määratakse **_css_** selektori vastus,
             yield response.follow(next_page, self.parse)
 ````
 
+***
 
 
+Edasi: [Robots.txt]()
