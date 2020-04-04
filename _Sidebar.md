@@ -1,6 +1,6 @@
 # Scrapy
 
-* Veebi koorimine
+* [Veebi koorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
 
 * Scrapy
 
