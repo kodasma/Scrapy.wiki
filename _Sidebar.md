@@ -2,7 +2,7 @@
 
 **Sissejuhatus**
 
-* [Veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)
+* [Veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebikoorimine)
 
 * [Scrapy](https://github.com/kodasma/Scrapy/wiki/Scrapy)
 
