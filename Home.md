@@ -4,4 +4,4 @@ Antud õppematerjal on koostatud Tallinna Ülikooli informaatika eriala bakalaur
 Koostas: Kevin Kodasma
 
 #
-**Alustuseks:** Mis on [veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebi-koorimine)?
+**Alustuseks:** Mis on [veebikoorimine](https://github.com/kodasma/Scrapy/wiki/Veebikoorimine)?
