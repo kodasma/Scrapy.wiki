@@ -3,5 +3,5 @@ Antud õppematerjal on koostatud Tallinna Ülikooli informaatika eriala bakalaur
 
 Koostas: Kevin Kodasma
 
-
+#
 Alustaksime sellest, et mis on üldse [veebi koorimine]()?
