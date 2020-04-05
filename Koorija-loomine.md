@@ -8,11 +8,11 @@ Ava alt vasakult nurgast **_Terminal_**. **_Terminal_**'i kirjutame käsu
 
 Ja vajutame **_enter_**.
 
-![](http://www.tlu.ee/~kodasma/baka/pildid/scr7.PNG)
+![](http://www.tlu.ee/~kodasma/baka/pildid/scr7_2.jpg)
 
 Sellega loob **_Scrapy_** meie projekti vajaminevad failid.
 
-![](http://www.tlu.ee/~kodasma/baka/pildid/scr8.PNG)
+![](http://www.tlu.ee/~kodasma/baka/pildid/scr8_2.png)
 
 Nagu **_terminal_**'is öeldud tuleb oma ämbliku loomiseks liikuda loodud kausta **_amazon_**
 
