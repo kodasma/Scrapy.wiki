@@ -1,7 +1,27 @@
-Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda ja avada alt vasakult nurgast **_Terminal_**'i. **_Terminal_**'i kirjutame **_scrapy startproject amazon_**. Ja vajutame **_enter_**.
+Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda ja avada alt vasakult nurgast **_Terminal_**'i. **_Terminal_**'i kirjutame 
+
+`scrapy startproject amazon`
+
+Ja vajutame **_enter_**.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr7.PNG)
 
 Sellega loob **_Scrapy_** meie projekti vajaminevad failid.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr8.PNG)
+
+Nagu **_terminal_**'is öeldud tuleb oma ämbliku loomiseks liikuda loodud kausta **_amazon_**
+
+`cd amazon`
+
+Seejärel anda käsklus 
+
+`scrapy genspider amazon_spider amazon.com`
+
+Käsklus **_genspider_** on meie ämbliku genereerimiseks, **_amazon_spider_** on meie poolt antud nimi ja **_amazon.com_** on lehekülg, kust soovime koorima hakata.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/scr9.PNG)
+
+Nüüd võime näha oma failipuus **_spiders_** kaustas uut faili nimega **_amazon_spider.py_**.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/scr10.PNG)
