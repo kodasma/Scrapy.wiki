@@ -33,3 +33,6 @@ Avades tekkinud faili võime kohe kustutada ära rea
 Sest seda me ei vaja.
 
 ![](https://media.giphy.com/media/YkgYnO3CcaIDTa9b0H/giphy.gif)
+
+***
+**Järgmine:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
