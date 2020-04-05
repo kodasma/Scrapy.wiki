@@ -1,5 +1,6 @@
+### Idee antud näite juures on saada _**Amazon**_'i lehelt kätte viimase 30. päeva jooksul lehele lisatud raamatute pealkirjad, autorid ja nende hinnad. Kogu kupatus salvestatakse **_MySQL_** andmebaasi. Selle juures räägime, mis on **_Proxy_** ja mis on **_User-Agent_** ning kuidas neid kasutada.
 
-
+***
 
 Ava alt vasakult nurgast **_Terminal_**. **_Terminal_**'i kirjutame 
 
@@ -33,7 +34,7 @@ Avades tekkinud faili võime kohe kustutada ära rea
 
 `allowed_domains = ['amazon.com']`
 
-Sest seda me ei vaja. Selles näites üritame kätte saada **_Amazon_**'ist viimase 30 päeva jooksul lisatud raamatute nimekirja. Selle jaoks muudame ka **_start_urls_**'i väärtuseks vastava lingi:
+Sest seda me ei vaja. Selle jaoks muudame ka **_start_urls_**'i väärtuseks lingi, kus asuvad **_Amazon_**'i raamatud:
 
 https://www.amazon.com/s?bbn=283155&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&fst=as%3Aoff&qid=1586100353&rnid=1250225011&ref=lp_283155_nr_p_n_publication_date_0
 
