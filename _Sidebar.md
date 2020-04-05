@@ -14,6 +14,8 @@
 
 * [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
 
+* [Andmete hankimine]()
+
 * Andmete salvestamine
 
 * Mitmelt lehelt kraapimine
