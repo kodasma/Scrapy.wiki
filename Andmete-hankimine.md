@@ -1,1 +1,1 @@
-asd
+Enne, kui hakkame andmeid veebist koorima, loome kooritavate andmete jaoks ajutised konteinerid. Soovime saada kokku nelja asja - pealkirja, autorit, hinda ja kaanepildi linki.
