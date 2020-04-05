@@ -16,14 +16,12 @@
 
 * [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
 
-* Andmete salvestamine
-
 * Mitmelt lehelt kraapimine
 
 * Lehele sisselogimine
 
-* Tervikliku programmi loomine Amazonist kraapimiseks
+* Andmete salvestamine
 
-* User-Agent
+* User-Agent .....
 
-* Proxies
+* Proxies .....
