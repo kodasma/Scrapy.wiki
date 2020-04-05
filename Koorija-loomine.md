@@ -2,7 +2,7 @@
 
 ***
 
-Ava alt vasakult nurgast **_Terminal_**. **_Terminal_**'i kirjutame 
+Ava alt vasakult nurgast **_Terminal_**. **_Terminal_**'i kirjutame käsu
 
 `scrapy startproject amazon`
 
