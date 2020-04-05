@@ -12,7 +12,7 @@
 
 * [Installimised](https://github.com/kodasma/Scrapy/wiki/Installimised)
 
-* [Koorija loomine]()
+* [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
 
 * Andmete salvestamine
 
