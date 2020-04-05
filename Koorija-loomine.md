@@ -1,4 +1,4 @@
-### Idee antud näite juures on saada _**Amazon**_'i lehelt kätte viimase 30. päeva jooksul lehele lisatud raamatute pealkirjad, autorid ja nende hinnad. Kogu kupatus salvestatakse **_MySQL_** andmebaasi. Selle juures räägime, mis on **_Proxy_** ja mis on **_User-Agent_** ning kuidas neid kasutada.
+### Idee antud näite juures on saada _**Amazon**_'i lehelt kätte viimase 30. päeva jooksul lehele lisatud raamatute pealkirjad, autorid, nende hinnad ja kaanepildi link. Kogu kupatus salvestatakse **_MySQL_** andmebaasi. Selle juures räägime, mis on **_Proxy_** ja mis on **_User-Agent_** ning kuidas neid kasutada.
 
 ***
 
