@@ -33,4 +33,4 @@ Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas v
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr6.PNG)
 
 ***
-**Järgmiseks** alustame meie [koorija loomisega](https://github.com/kodasma/Scrapy/wiki/Koorja-loomine).
+**Järgmiseks** alustame meie [koorija loomisega](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine).
