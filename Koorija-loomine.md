@@ -25,3 +25,11 @@ Käsklus **_genspider_** on meie ämbliku genereerimiseks, **_amazon_spider_** o
 Nüüd võime näha oma failipuus **_spiders_** kaustas uut faili nimega **_amazon_spider.py_**.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr10.PNG)
+
+Avades tekkinud faili võime kohe kustutada ära rea
+
+`allowed_domains = ['amazon.com']`
+
+Sest seda me ei vaja.
+
+![](https://media.giphy.com/media/YkgYnO3CcaIDTa9b0H/giphy.gif)
