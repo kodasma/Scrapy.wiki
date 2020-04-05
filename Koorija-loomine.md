@@ -1,4 +1,7 @@
-Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda ja avada alt vasakult nurgast **_Terminal_**'i. **_Terminal_**'i kirjutame 
+
+
+
+Ava alt vasakult nurgast **_Terminal_**. **_Terminal_**'i kirjutame 
 
 `scrapy startproject amazon`
 
@@ -30,9 +33,11 @@ Avades tekkinud faili võime kohe kustutada ära rea
 
 `allowed_domains = ['amazon.com']`
 
-Sest seda me ei vaja.
+Sest seda me ei vaja. Selles näites üritame kätte saada **_Amazon_**'ist viimase 30 päeva jooksul lisatud raamatute nimekirja. Selle jaoks muudame ka **_start_urls_**'i väärtuseks vastava lingi:
 
-![](https://media.giphy.com/media/YkgYnO3CcaIDTa9b0H/giphy.gif)
+https://www.amazon.com/s?bbn=283155&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&fst=as%3Aoff&qid=1586100353&rnid=1250225011&ref=lp_283155_nr_p_n_publication_date_0
+
+![](https://media.giphy.com/media/LS3Jv09KJpyXxuoy1e/giphy.gif)
 
 ***
 **Järgmine:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
