@@ -1,4 +1,3 @@
-## Scrapy
 **_Scrapy_** on tasuta ja avatud lähtekoodiga **_Python_**'i veebiraamistik. See võimaldab saata taotlusi veebilehtedele ja vajalikud andmed läbi **_HTML_**-koodi erldada. Et asjast paremini aru saada, on näitena toodud kõige lihtsam **_Scrapy_** ämblik ehk veebikoorimise programm. Programm koorib veebilehelt http://quotes.toscrape.com autori ja tema tsitaadi kõikidelt lehtedelt, kus infot on.
 
 ````python
