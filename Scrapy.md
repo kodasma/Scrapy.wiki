@@ -27,7 +27,7 @@ class QuotesSpider(scrapy.Spider):
 
 Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse **_scrapy.Spider_**. Selle järgi programm teab, et hakkame looma oma ämblikut ja läheb veebikoorimiseks.
 
-````
+````python
 import scrapy
 
 class QuotesSpider(scrapy.Spider):
@@ -35,7 +35,7 @@ class QuotesSpider(scrapy.Spider):
 
 Järgnevalt antakse meie ämblikule nimi **_quotes_** ning link kust veebi koorima hakatakse -  http://quotes.toscrape.com/tag/humor/.
 
-````
+````python
 name = 'quotes'
 start_urls = [
         'http://quotes.toscrape.com/tag/humor/',
@@ -50,7 +50,7 @@ Enne kui liigume edasi, tuleb selgeks teha, mille järgi **_Scrapy_** veebilehel
 
 Inspekteerides üht tsitaati saame teada, et see asub **_div_** elemendi sees, mille klass on **_quote_**. Alloleval real näeme klassikalise **_css selektori_** vormi. Andmete tagastamiseks on **_response.css_** ja sulgudes on märgitud, miliseid andmeid täpselt soovime. Klassi tähistatakse css selektorites punktiga( . ).
 
-```
+```python
 response.css('div.quote')
 ```
 
@@ -58,7 +58,7 @@ response.css('div.quote')
 
 Meie koodi teises pooles on vaikimisi callback meetod **_parse_**, millele antakse argumendina sisse **_response_** objekt. Funktsiooni sees on **_for_**-tsükkel, mis käib läbi kõik **_div_** elemendid ja tagastab **_yield_**-i abil autori ning tsitaadi. Autori puhul võite näha kuidas meie ämblik suundub **_div_**-i sees omakorda **_small_** elemendi sisse, mille klassiks on **_author_**. Teksti puhul **_span_** elemendi sisse, mille klassiks on **_text_**.
 
-````
+````python
     def parse(self, response):
         for quote in response.css('div.quote'):
             yield {
@@ -86,7 +86,7 @@ Inspekteerides antud lehel **_next_** nuppu, näeme et see on määratud **_a_**
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr1.PNG)
 
 Näeme, et **_next_page_** väärtuseks määratakse **_css_** selektori vastus, mis saadakse atribuut **_href_**-i kohalt, mis asub elemendi **_a_** sees, mis omakorda asub elemendi **_li_** sees, mille klassiks on **_next_**. Sellest järgmisel real kontrollitakse **_if_** lausega, kui **_next_page_**-i väärtus ei ole **_None_**, siis liigutakse **_response.follow_** abiga järgmisele lehele ja käivitatakse **_self.parse_**. 
-````
+````python
         next_page = response.css('li.next a::attr("href")').get()
         if next_page is not None:
             yield response.follow(next_page, self.parse)
