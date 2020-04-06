@@ -59,3 +59,19 @@ Järgmiseks tuleb täpselt sama korrata autori, hinna ja kaanepildi lingiga. Tul
 ![](http://www.tlu.ee/~kodasma/baka/pildid/q6.PNG)
 
 Võid näha, et kaanepildi lingi puhul me ei soovi saada mitte teksti **_(::text)_** vaid attribuuti **_(::attr(src))_**.
+
+Edasi peame saadava info meie ajutistesse konteineritesse paigutama. Pealkirja paigutamiseks on järgmine koodirida:
+
+```python
+items['product_name'] = product_name
+```
+
+Korrata sama ka ülejäänutega. Lõpus oleva **_pass_** käskluse võib nüüd ära kustutada, kuna me enam ei soovi, et meie funktsioonist üle astutakse. Selle asemel peame **_yield_** käsklusega tagastama **_items_**'i.
+
+```python
+yield items
+```
+
+Tulemus on selline:
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/q7.PNG)
