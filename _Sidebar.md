@@ -10,7 +10,7 @@
 
 **Programm**
 
-* [Installimised](https://github.com/kodasma/Scrapy/wiki/Installimised)
+* [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Installimised)
 
 * [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
 
