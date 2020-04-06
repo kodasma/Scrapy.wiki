@@ -47,10 +47,15 @@ Eesmärgiks on, et lõpuks oleks aktiveeritud (rohelise või kollase taustaga) a
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/q4.jpg)
 
-Meie amazon_spider.py faili kirjutatav kood peaks välja nägema selline:
+Meie amazon_spider.py faili **_parse_** funktsiooni kirjutatav kood peaks välja nägema selline:
 
 ```python
  product_name = response.css('.a-color-base.a-text-normal::text').extract()
 ```
 
 Deklareerime muutuja **_product_name_** ja anname talle väärtuseks **_css_** selektori, mille sulgudes on **_Amazon_**'i lehe all ääres olevast lahtrist kopeeritud rida. Kuna soovime kätte saada selles elemendis olevat teksti, on lõppu lisatud **_::text_**.
+Järgmiseks tuleb täpselt sama korrata autori, hinna ja kaanepildi lingiga. Tulemus peaks olema selline:
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/q6.PNG)
+
+Võid näha, et kaanepildi lingi puhul me ei soovi saada mitte teksti **_(::text)_** vaid attribuuti **_(::attr(src))_**.
