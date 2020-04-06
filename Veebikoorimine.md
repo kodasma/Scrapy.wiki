@@ -4,6 +4,8 @@ Veebikoorimine või veebikraapimine tuleb inglise keelsest mõistest **_web scra
 
 Kuna andmed on üks tähtsamaid varasid, siis kasutatakse veebikoorimist sõltuvalt kontekstist väga laialdaselt. Näiteks kõikvõimalike veebilehtede otsingumootorid töötavad veebikoorimise näol.
 
+Teine levinud mõiste antud teema kohta on **_web_crawling_**. Otsetõlkes võiks ta olla **_veebi roomamine_**. Andmekaitse ja infoturbe leksikon annab vasteks **_veebisorimine_**. Olenevalt tõlkest tähendus jääb samaks. Kuna ämblik on üks põhiline loom, kes roomab(_**crawl**_) ja oma paljude koibadega justkui saaki(_**andmeid**_) enda poole tiriks, kujuneski veebikoorimise/-sorimise programmi nimeks ämblik(_**spider**_).
+
 ***
 
 **Järgmiseks:** Mis on [Scrapy](https://github.com/kodasma/Scrapy/wiki/Scrapy)?
