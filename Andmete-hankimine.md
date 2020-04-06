@@ -31,7 +31,11 @@ items = AmazonItem()
 
 ***
 
-Nüüd liigume lõpuks meie andmete koorimise juurde. Selleks peame _**css selektorite**_ abil deklareerima iga soovitud asja kohta muutuja. Esimeseks võtame pealkirja. Meil on vaja kätte saada pealkirja klass **_html_**'s. Selle jaoks tuleb mängu _**SelectorGadget**_. Olles meie amazoni [lehel](https://www.amazon.com/s?bbn=283155&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&fst=as%3Aoff&qid=1586179883&rnid=1250225011&ref=lp_283155_nr_p_n_publication_date_0) saame ülevalt paremalt selle aktiveerida.
+Nüüd liigume lõpuks meie andmete koorimise juurde. Selleks peame _**css selektorite**_ abil deklareerima iga soovitud asja kohta muutuja. Esimeseks võtame pealkirja. Meil on vaja kätte saada pealkirja klass **_html_**'s. Selle jaoks tuleb mängu _**SelectorGadget**_. _**SelectorGadget**_ on **_Chrome_**'i laiendus, mille abil saab lihtsalt kätte **_html_**-i atribuudid **_css_** selektorile sobibval kujul.
+
+*******
+
+Olles meie amazoni [lehel](https://www.amazon.com/s?bbn=283155&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&fst=as%3Aoff&qid=1586179883&rnid=1250225011&ref=lp_283155_nr_p_n_publication_date_0) saame ülevalt paremalt selle aktiveerida.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/q1.jpg)
 
