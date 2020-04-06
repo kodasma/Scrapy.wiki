@@ -24,7 +24,7 @@ class QuotesSpider(scrapy.Spider):
 
 ### Mis siis täpselt koodis toimub?
 
-Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse **_scrapy.Spider_**. Selle järgi programm teab, et hakkame looma oma ämblikut ja läheb veebikoorimiseks.
+Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse argumendina **_scrapy.Spider_**. Too argument on **_Scrapy_** sisse ehitatud ämblik, millele kõik teised ämblikud toetuvad. Tema ülesandeks ei ole midagi muud, kui saata taotlusi **_start_urls_**'i sisse antud lehekülgedelt ja käivitada **_parse_** funktsioon. Selle järgi programm teab, et hakkame looma oma ämblikut ja läheb veebikoorimiseks.
 
 ````python
 import scrapy
