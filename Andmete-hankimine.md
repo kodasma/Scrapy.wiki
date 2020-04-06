@@ -53,4 +53,4 @@ Meie amazon_spider.py faili kirjutatav kood peaks välja nägema selline:
  product_name = response.css('.a-color-base.a-text-normal::text').extract()
 ```
 
-**_Amazon_**'i lehe all äärest olevast lahtrist kopeeritud rida asub meie selektori sulgudes ning kuna me soovime saada kätte saada selles elemndis olevat teksti, siis on lõppu lisatud **_::text_**.
+Deklareerime muutuja **_product_name_** ja anname talle väärtuseks **_css_** selektori, mille sulgudes on **_Amazon_**'i lehe all ääres olevast lahtrist kopeeritud rida. Kuna soovime kätte saada selles elemendis olevat teksti, on lõppu lisatud **_::text_**.
