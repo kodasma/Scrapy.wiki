@@ -38,4 +38,4 @@ scrapy crawl amazon_spider
 
 ***
 
-**Järgmiseks:** [Proxy]()
+**Järgmiseks:** [Proxy](https://github.com/kodasma/Scrapy/wiki/Proxy)
