@@ -18,7 +18,7 @@
 
 * [Proxy](https://github.com/kodasma/Scrapy/wiki/Proxy)
 
-* Mitmelt lehelt kraapimine
+* [Mitmelt lehelt koorimine](https://github.com/kodasma/Scrapy/wiki/Mitmelt-lehelt-koorimine)
 
 * Lehele sisselogimine
 
