@@ -8,4 +8,21 @@ või
 
 "Tere, ma olen **_Safari iPhone_**'i peal".
 
-Veebiserver saab selle info abil anda erinevatele veebibrauseritele ja operatsioonisüsteemidele erinevaid lehti. Näiteks telefonid suunatakse just telefoni jaoks kujundatud lehtedele. Uuendatud ja kaasaaegsemate võimalustega lehed uuematele veebibrauseritele. Uutematele veebibrauseritele uuendatud ja kaasaegsemate võimalustega lehed. Ja näiteks **_Internet Explorer 6_**'le teade "Palun uuenda oma brauserit".
+Veebiserver saab selle info abil anda erinevatele veebibrauseritele ja operatsioonisüsteemidele erinevaid lehti. Näiteks telefonid suunatakse just telefoni jaoks kujundatud lehtedele. Uuendatud ja kaasaaegsemate võimalustega lehed uuematele veebibrauseritele. Uutematele veebibrauseritele uuendatud ja kaasaegsemate võimalustega lehed. Ja näiteks **_Internet Explorer 6_**'le teade "Palun uuenda oma brauserit". Trükkides **_Google_**'i **_"what is my user agent"_**, leiad enda user-agenti:
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e3.PNG)
+
+***
+
+Nüüd põhjuseni, miks meie kood ei tööta. Nimelt **_Amazon_** seab tihtipeale piiranguid, kes ja kus kohast saab andmeid koorida. Kõige lihtsam viis sellest mööda pääseda, on meie programmis deklareerida meie **_User-Agent_** ja anda talle väärtuseks **_Google_**'i **_User-Agent_**. Kuna **_Amazon_** soovib, et **_Google_**'i otsingusse ilmuks nende lehel olevad tooted, saab **_Google_** pea igale poole ligi. Selle jaoks võtame lahti meie **_settings.py_** faili ja otsime üles koha, kus kommentaaris on juba **_User-Agent_** mainitud.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e4.PNG)
+
+Seejärel kirjutame **_Google_**'i otsingusse **_"googlebot user-agent"_** ja avame lingi, mis viib **_developers.whatismybrowser.com_** lehele.
+
+![]()
+
+Ja kopeerime sealt esimese lingi.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e6.PNG)
+
