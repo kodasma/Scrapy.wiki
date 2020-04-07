@@ -98,4 +98,12 @@ scrapy crawl amazon_spider
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/e1_1.PNG)
 
-Selgub, et asi millegipärast ei tööta ja terminali veidi kerides näeme mingit errorit.
+Kerides terminalis veidi ülespoole peaks pilt olema umbes selline:
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e2.PNG)
+
+**PS!** Tehes sellist asja esimest korda võib aga juhtuda, et programm ei saa andmeid kätte.
+
+***
+
+**Sellega seoses järgmine teema:** [User-Agent ja Proxy]().
