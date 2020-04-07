@@ -1,5 +1,3 @@
-## User-Agent
-
 Kui su internetibrauser suundub veebilehele, siis on **_HTTP_** päises temaga kaasas **_User-Agent_**'i väli. Väljal olev sisu sõltub veebibrauserist. Igal brauseril on oma tunnustega **_User-Agent_**. Põhimõtteliselt on User-Agent brauseri viis öelda veebiserverile näiteks 
 
 "Tere, mina olen **_Mozilla Firefox_**, mis jookseb **_Windows 7_**'l" 
