@@ -9,7 +9,7 @@ from ..items import AmazonItem
 class AmazonSpiderSpider(scrapy.Spider):
     name = 'amazon_spider'
     start_urls = [
-        ''
+        'https://www.amazon.com/b/ref=audible_BHP?ie=UTF8&node=18145289011&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=merchandised-search-leftnav&pf_rd_r=TC0BEZEKWSVNYEFBSX2J&pf_rd_r=TC0BEZEKWSVNYEFBSX2J&pf_rd_t=101&pf_rd_p=d7492e89-3625-45d0-83d7-ecb412133ef1&pf_rd_p=d7492e89-3625-45d0-83d7-ecb412133ef1&pf_rd_i=283155'
     ]
 
     def parse(self, response):
@@ -25,3 +25,7 @@ class AmazonSpiderSpider(scrapy.Spider):
 
         yield items
 ```
+
+Momendil saame me kõik andmed korraga üksteise otsa - kõik autorid, kõik lingid ja kõik pealkirjad. Esimeseks edasiarenduseks oleks for-tsükli loomine, mille abil saaksime iga raamatu kõik andmed koos - esimese raamatu autor, link ja pealkiri; teise raamatu autor, link jne. 
+
+Selle jaoks loome meie parse funktsiooni muutuja books ning anname talle väärtuseks css selektori, mis haarab lehelt li elemendi klassiga s-result-item.
