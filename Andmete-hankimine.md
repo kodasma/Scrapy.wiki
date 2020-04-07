@@ -95,5 +95,3 @@ Et oma progammi käima panna on vaja avada **_terminal_** ja veenduda, et asud *
 ```python
 scrapy crawl amazon_spider
 ```
-
-![](http://www.tlu.ee/~kodasma/baka/pildid/e1.PNG)
