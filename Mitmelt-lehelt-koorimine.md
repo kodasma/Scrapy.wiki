@@ -26,6 +26,10 @@ class AmazonSpiderSpider(scrapy.Spider):
         yield items
 ```
 
-Momendil saame me kõik andmed korraga üksteise otsa - kõik autorid, kõik lingid ja kõik pealkirjad. Esimeseks edasiarenduseks oleks for-tsükli loomine, mille abil saaksime iga raamatu kõik andmed koos - esimese raamatu autor, link ja pealkiri; teise raamatu autor, link jne. 
+Momendil saame me kõik andmed korraga üksteise otsa - kõik autorid, kõik lingid ja kõik pealkirjad. Esimeseks edasiarenduseks oleks **_for_**-tsükli loomine, mille abil saaksime iga raamatu kõik andmed koos - esimese raamatu autor, link ja pealkiri; teise raamatu autor, link jne. 
 
-Selle jaoks loome meie parse funktsiooni muutuja books ning anname talle väärtuseks css selektori, mis haarab lehelt li elemendi klassiga s-result-item.
+Selle jaoks loome meie **_parse_** funktsiooni muutuja **_books_** ning anname talle väärtuseks **_css_** selektori, mis haarab lehelt **_li_** elemendi klassiga **_s-result-item_**.
+
+```python
+books = response.css('li.s-result-item')
+```
