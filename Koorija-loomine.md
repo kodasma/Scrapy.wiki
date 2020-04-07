@@ -1,4 +1,4 @@
-### Idee antud näite juures on saada _**Amazon**_'i lehelt kätte viimase 30 päeva jooksul lehele lisatud raamatute pealkirjad, autorid, nende hinnad ja kaanepildi link. Kogu kupatus salvestatakse **_MySQL_** andmebaasi. Lisaks räägime, mis on **_Proxy_** ja mis on **_User-Agent_** ning kuidas neid kasutada.
+### Idee antud näite juures on saada _**Amazon**_'i lehelt kätte lehele lisatud audioraamatute pealkirjad, autorid ja kaanepildi lingid. Kogu kupatus salvestatakse **_MySQL_** andmebaasi. Lisaks räägime, mis on **_Proxy_** ja mis on **_User-Agent_** ning kuidas neid kasutada.
 
 ***
 
@@ -42,9 +42,9 @@ Sest seda me ei vaja.
 
 Muudame ka **_start_urls_**'i väärtuseks lingi, kus asuvad **_Amazon_**'i raamatud:
 
-https://www.amazon.com/s?bbn=283155&rh=n%3A283155%2Cp_n_publication_date%3A1250226011&dc&fst=as%3Aoff&qid=1586100353&rnid=1250225011&ref=lp_283155_nr_p_n_publication_date_0
+https://www.amazon.com/b/ref=audible_BHP?ie=UTF8&node=18145289011&pf_rd_m=ATVPDKIKX0DER&pf_rd_s=merchandised-search-leftnav&pf_rd_r=D74741YZA7BRQ9KYAF9Z&pf_rd_r=D74741YZA7BRQ9KYAF9Z&pf_rd_t=101&pf_rd_p=d7492e89-3625-45d0-83d7-ecb412133ef1&pf_rd_p=d7492e89-3625-45d0-83d7-ecb412133ef1&pf_rd_i=283155
 
-![](http://www.tlu.ee/~kodasma/baka/pildid/g6.PNG)
+![](http://www.tlu.ee/~kodasma/baka/pildid/w3.PNG)
 
 ***
 **Järgmine:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
