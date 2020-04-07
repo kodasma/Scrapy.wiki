@@ -95,3 +95,7 @@ Et oma progammi käima panna on vaja avada **_terminal_** ja veenduda, et asud *
 ```python
 scrapy crawl amazon_spider
 ```
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e1_1.PNG)
+
+Selgub, et asi millegipärast ei tööta ja terminali veidi kerides näeme mingit errorit.
