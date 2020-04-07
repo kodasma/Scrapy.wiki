@@ -30,11 +30,15 @@ Ja paigutame ta meie **_settings.py_** faili sellisel kujul:
 USER_AGENT = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
 ```
 
-Üritades nüüd uuesti meie programmi tööle panna leiame, et asi töötab nii kui peab.
+Paneme oma programmi järgmise käsuga uuesti tööle.
 
 ```python
 scrapy crawl amazon_spider
 ```
+
+Ja nüüd näeme, et asi töötab nii nagu peab.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/e2.PNG)
 
 ***
 
