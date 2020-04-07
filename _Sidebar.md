@@ -14,12 +14,10 @@
 
 * [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
 
+* [User-Agent ja Proxy]()
+
 * Mitmelt lehelt kraapimine
 
 * Lehele sisselogimine
 
 * Andmete salvestamine
-
-* User-Agent .....
-
-* Proxies .....
