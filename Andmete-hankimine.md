@@ -106,4 +106,4 @@ Kerides terminalis veidi ülespoole peaks pilt olema umbes selline:
 
 ***
 
-**Sellega seoses järgmine teema:** [User-Agent ja Proxy](https://github.com/kodasma/Scrapy/wiki/User-Agent-ja-Proxy).
+**Sellega seoses järgmine teema:** [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent).
