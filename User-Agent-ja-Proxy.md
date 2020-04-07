@@ -20,9 +20,24 @@ Nüüd põhjuseni, miks meie kood ei tööta. Nimelt **_Amazon_** seab tihtipeal
 
 Seejärel kirjutame **_Google_**'i otsingusse **_"googlebot user-agent"_** ja avame lingi, mis viib **_developers.whatismybrowser.com_** lehele.
 
-![]()
+![](http://www.tlu.ee/~kodasma/baka/pildid/e5_1.PNG)
 
 Ja kopeerime sealt esimese lingi.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/e6.PNG)
 
+Ja paigutame ta meie **_settings.py_** faili sellisel kujul:
+
+```python
+USER_AGENT = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+```
+
+Üritades nüüd uuesti meie programmi tööle panna leiame, et asi töötab nii kui peab.
+
+```python
+scrapy crawl amazon_spider
+```
+
+***
+
+**Järgmiseks:** [Proxy]()
