@@ -14,7 +14,7 @@
 
 * [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
 
-* [User-Agent ja Proxy]()
+* [User-Agent ja Proxy](https://github.com/kodasma/Scrapy/wiki/User-Agent-ja-Proxy)
 
 * Mitmelt lehelt kraapimine
 
