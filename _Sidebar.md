@@ -16,7 +16,7 @@
 
 * [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent)
 
-* [Proxy]()
+* [Proxy](https://github.com/kodasma/Scrapy/wiki/Proxy)
 
 * Mitmelt lehelt kraapimine
 
