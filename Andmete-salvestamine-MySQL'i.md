@@ -22,7 +22,7 @@ Sellisel juhul sule oma **_installer_** ja ava see uuesti. Nüüd avaneb teistsu
 
 Paremalt äärest valida **_"Add ..."_**. Lahtrist **_"Available Products"_** laiendada **_MySQL Servers_** valikut nii palju, et saab valida **_"MySQL Server 8.0.19 - X64"_**.
 
-
+![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/t5-2.png)
 
 Peale seda liigutada see kahe lahtri vahel oleva rohelise noole abil paremasse lahtrisse ning vajutada tema ees oleva **_+_** märgi peale. Tuleb eemaldada linnuke **_"Server data files"_** eest. Peale seda vajutada **_"Next"_** ja **_"Execute"_**.
 
