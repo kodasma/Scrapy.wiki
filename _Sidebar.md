@@ -20,4 +20,4 @@
 
 * [Lehele logimine](https://github.com/kodasma/Scrapy/wiki/Lehele-logimine)
 
-* Andmete salvestamine
+* [Andmete salvestamine MySQL'i](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine-MySQL'i)
