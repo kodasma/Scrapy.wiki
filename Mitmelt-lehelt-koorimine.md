@@ -228,4 +228,4 @@ Sellega olema lõpuks jõudnud nii kaugele, et saame ilusti kätte esimese kümn
 
 ***
 
-**Lõpetuseks:** [Andmete salvestamine MySQL'i]()
+**Järgmiseks:** [Lehele logimine]()
