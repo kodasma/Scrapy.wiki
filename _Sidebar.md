@@ -16,10 +16,8 @@
 
 * [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent)
 
-* [Proxy](https://github.com/kodasma/Scrapy/wiki/Proxy)
-
 * [Mitmelt lehelt koorimine](https://github.com/kodasma/Scrapy/wiki/Mitmelt-lehelt-koorimine)
 
-* Lehele sisselogimine
+* [Lehele logimine]()
 
 * Andmete salvestamine
