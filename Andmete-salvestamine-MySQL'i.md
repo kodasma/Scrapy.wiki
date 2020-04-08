@@ -24,6 +24,10 @@ Paremalt äärest valida **_"Add ..."_**. Lahtrist **_"Available Products"_** la
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/t5-2.png)
 
-Peale seda liigutada see kahe lahtri vahel oleva rohelise noole abil paremasse lahtrisse ning vajutada tema ees oleva **_+_** märgi peale. Tuleb eemaldada linnuke **_"Server data files"_** eest. Peale seda vajutada **_"Next"_** ja **_"Execute"_**.
+Peale seda liigutada see kahe lahtri vahel oleva rohelise noole abil paremasse lahtrisse ning vajutada tema ees oleva **_+_** märgi peale. Tuleb eemaldada linnuke **_"Server data files"_** eest. 
 
-Ideeliselt võiks nüüd üht või teistmoodi olla vajalikud vahendid installitud. Järgnevalt kirjutame Start menüüsse 
+![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/t6.png)
+
+Peale seda vajutada **_"Next"_** ja **_"Execute"_**.
+
+Ideeliselt võiks nüüd üht või teistmoodi olla vajalikud vahendid installitud. Järgnevalt kirjutame **_Start_** menüüsse **_"MySQL Workbench"_** ja avame selle.
