@@ -18,6 +18,6 @@
 
 * [Mitmelt lehelt koorimine](https://github.com/kodasma/Scrapy/wiki/Mitmelt-lehelt-koorimine)
 
-* [Lehele logimine]()
+* [Lehele logimine](https://github.com/kodasma/Scrapy/wiki/Lehele-logimine)
 
 * Andmete salvestamine
