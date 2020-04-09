@@ -160,4 +160,6 @@ Paneme meie programmi käima ja laseme tal lõpuni töötada. Nüüd võtame lah
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z11.png)
 
+***
+
 ### Sellega oleme enda eesmärgi saavutanud - õnnestus koorida Amazoni lehelt esimese kümne lehe audioraamatud ning need MySQL andmebaasi salvestada.
