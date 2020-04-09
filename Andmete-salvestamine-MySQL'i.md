@@ -1,3 +1,7 @@
+### Hetkel on meie kooritud andmed mitte nii ilusal kujul vaadatavad ainult terminalist. Järgnevalt arendame oma programmi edasi nii, et kõik kooritud andmed salvestatakse otse MySQL andmebaasi.
+
+***
+
 Allolevalt lingilt laeme alla **_MySQL Installer_**'i.
 
 https://dev.mysql.com/downloads/installer/
@@ -14,4 +18,23 @@ Ava **_installer_** ja paigaldusprotsessi igas aknas, kus on võimalik, tuleb va
 
 Sisestage endale sobiv ja ärge seda ära unustage, muidu tuleb **_MySQL_** koos sinnakuuluvaga uuesti installida.
 
-Järgnevalt jätame **_MySQL_**'i korraks sinnapaika ja suundume tagasi meie **_PyCharm_**'i projekti.
+### Järgnevalt jätame MySQL'i korraks sinnapaika ja suundume tagasi meie PyCharm'i projekti.
+
+***
+
+Enne kui jõuame meie andmete salvestamiseni, peame rääkima failipuus asuvast failist nimega **_pipelines.py_**.
+
+![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z1.png)
+
+Pipeline on meetod, kus kooritud andmeid töödeldakse. Kui pipeline saab andmed sisse tehakse üks järgnevatest otsustest:
+* Töödeldakse andmeid edasi
+* Visatakse andmed pipeline'st välja
+* Lõpetatakse andmete töötlemine
+
+Pipeline'i kasutatakse järgnevatel eesmärkidel:
+* Kontrollimaks, et ei oleks korduvaid andmeid
+* Kontrollimaks, kas on olemas kõik vajalikud väljad
+* Andmete andmebaasi salvestamiseks
+* HTML andmete puhastamiseks
+
+Nagu juba räägitud, meie hakkame andmeid andmebaasi salvestama. Selleks, et **_pipeline_**'i kasutada saaks peame selle ka **_settings.py_** failist lubama.
