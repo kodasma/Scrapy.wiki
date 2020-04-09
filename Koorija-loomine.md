@@ -47,4 +47,4 @@ https://www.amazon.com/b/ref=audible_BHP?ie=UTF8&node=18145289011&pf_rd_m=ATVPDK
 ![](http://www.tlu.ee/~kodasma/baka/pildid/w3.PNG)
 
 ***
-**Järgmine:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
+**Järgmiseks:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
