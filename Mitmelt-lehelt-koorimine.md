@@ -228,4 +228,4 @@ Sellega olema lõpuks jõudnud nii kaugele, et saame ilusti kätte esimese kümn
 
 ***
 
-**Järgmiseks:** [MySQL'i paigaldus](https://github.com/kodasma/Scrapy/wiki/MySQL'i-paigaldus)
+**Järgmiseks:** [Andmete aslvestamine MySQL'i](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine-MySQL'i)
