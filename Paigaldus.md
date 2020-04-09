@@ -28,7 +28,7 @@ Edasi tuleb **_File_** menüüst valida **_Settings_**. Vasakult alammenüü **_
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr5.PNG)
 
-Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy package_** meie projekti installitud.
+Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy_** teek meie projekti installitud.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/scr6.PNG)
 
