@@ -18,4 +18,4 @@
 
 * [Mitmelt lehelt koorimine](https://github.com/kodasma/Scrapy/wiki/Mitmelt-lehelt-koorimine)
 
-* [Andmete salvestamine MySQL'i](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine-MySQL'i)
+* [MySQL'i paigaldus](https://github.com/kodasma/Scrapy/wiki/MySQL'i-paigaldus)
