@@ -34,4 +34,4 @@ Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas v
 
 Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda.
 ***
-**Järgmine:** [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
+**Järgmiseks:** [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
