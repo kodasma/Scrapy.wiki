@@ -1,7 +1,3 @@
-## Hetkel on meie kooritud andmed mitte nii ilusal kujul vaadatavad ainult terminalist. Järgnevalt arendame oma programmi edasi nii, et kõik kooritud andmed salvestatakse otse MySQL andmebaasi.
-
-### MySQL-i installimine
-
 Allolevalt lingilt laeme alla **_MySQL Installer_**'i.
 
 https://dev.mysql.com/downloads/installer/
