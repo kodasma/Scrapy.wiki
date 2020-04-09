@@ -159,3 +159,5 @@ Kood **_pipelines.py_** failis peaks lõpuks välja nägema selline:
 Paneme meie programmi käima ja laseme tal lõpuni töötada. Nüüd võtame lahti **_MySQL Workbench_**'i. Tehes vasakus **_Navigator_** sektsioonis valge ala peal parema hiirekliki ja valides **_"Refresh All"_** näeme, et **_Tables_** valiku ette tekkis linnuke. Seda laiendades näeme, et on loodud **_books_** tabel. Tehes **_books_** tabeli peal parema kliki ning valides **_"Select Rows - Limit 1000"_** avaneb meile vaade, kus näeme enda kooritud andmeid kenasti tabelis.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z11.png)
+
+### Sellega oleme enda eesmärgi saavutanud - õnnestus koorida Amazoni lehelt esimese kümne lehe audioraamatud ning need MySQL andmebaasi salvestada.
