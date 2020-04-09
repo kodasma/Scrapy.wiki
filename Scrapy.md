@@ -93,4 +93,4 @@ Näeme, et **_next_page_** väärtuseks määratakse **_css_** selektori vastus,
 
 ***
 
-**Tutvus tehtud, asume asja kallale:** [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Paigaldus)
+**Järgmiseks:** [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Paigaldus)
