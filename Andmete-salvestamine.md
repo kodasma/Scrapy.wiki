@@ -1,0 +1,1 @@
+## Hetkel on meie kooritud andmed mitte nii ilusal kujul vaadatavad ainult terminalist. Järgnevalt arendame oma programmi edasi nii, et kõik kooritud andmed salvestatakse otse MySQL andmebaasi.
