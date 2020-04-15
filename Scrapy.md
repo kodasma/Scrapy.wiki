@@ -1,4 +1,4 @@
-_Scrapy_ on tasuta ja avatud lähtekoodiga _Python_'i veebiraamistik. See võimaldab saata taotlusi veebilehtedele ja vajalikud andmed läbi _HTML_-koodi eraldada. Et asjast paremini aru saada, on näitena toodud kõige lihtsam _Scrapy_ ämblik ehk veebikoorimise programm. Programm koorib veebilehelt http://quotes.toscrape.com autori ja tema tsitaadi kõikidelt lehtedelt, kus infot on. http://quotes.toscrape.com on lehekülg kuulsate inimeste tsitaatidega, mis on loodud just _Scrapy_ raamistikuga tutvumiseks.
+_Scrapy_ on tasuta ja avatud lähtekoodiga _Python_'i veebiraamistik. See võimaldab saata taotlusi veebilehtedele ja vajalikud andmed läbi _HTML_-koodi eraldada. Et asjast paremini aru saada, on näitena toodud kõige lihtsam _Scrapy_ ämblik ehk veebikoorimise programm. Eesmärgiks on Scrapy loojate poolt tekitatud veebilehelt aadressiga http://quotes.toscrape.com andmeid kätte saada. Programm koorib autori ja tema tsitaadi kõikidelt lehekülgedelt, kus infot on.
 
 ````python
 import scrapy
@@ -24,7 +24,7 @@ class QuotesSpider(scrapy.Spider):
 
 ### Mis siis täpselt koodis toimub?
 
-Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse argumendina **_scrapy.Spider_**. Too argument on **_Scrapy_** sisse ehitatud ämblik, millele kõik teised ämblikud toetuvad. Tema ülesandeks ei ole midagi muud, kui saata taotlusi **_start_urls_**'i sisse antud lehekülgedelt ja käivitada **_parse_** funktsioon. Selle järgi programm teab, et hakkame looma oma ämblikut ja läheb veebikoorimiseks.
+Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse argumendina **_scrapy.Spider_**. Too argument on **_Scrapy_** sisse ehitatud ämblik, millele kõik teised ämblikud toetuvad. Tema ülesandeks ei ole midagi muud, kui saata taotlusi listi **_start_urls_** sisse antud lehekülgedelt ja käivitada meetod **_parse_**. Selle järgi programm teab, et hakkame looma oma ämblikut ja läheb veebikoorimiseks.
 
 ````python
 import scrapy
@@ -47,7 +47,7 @@ Enne kui liigume edasi, tuleb selgeks teha, mille järgi **_Scrapy_** veebilehel
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/divquote.PNG)
 
-Inspekteerides üht tsitaati saame teada, et see asub **_div_** elemendi sees, mille klass on **_quote_**. Alloleval real näeme klassikalise **_css selektori_** vormi. Andmete tagastamiseks on **_response.css_** ja sulgudes on märgitud, miliseid andmeid täpselt soovime. Klassi tähistatakse css selektorites punktiga( . ).
+Inspekteerides üht tsitaati saame teada, et see asub **_div_** elemendi sees, mille klass on **_quote_**. Alloleval real näeme klassikalise **_css selektori_** vormi. Andmete tagastamiseks on **_response.css_** ja sulgudes on märgitud, miliseid andmeid täpselt soovime. Klass erladatakse css selektorites punktiga( . ).
 
 ```python
 response.css('div.quote')
