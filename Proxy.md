@@ -14,7 +14,7 @@ Trükime sisse **_scrapy-proxy-pool_** ja vajutame all ääres olevale **_'Insta
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/e9.PNG)
 
-Nüüd on meil vaja **_scrapy-proxy-pool_**'i õpetavalt **_Github_**'i lehelt kopeerida kaks asja meie **_settings.py_** faili. Asukoht ei reaalsuses rolli. Viisakusest koodi ülesehituse vastu paigutaksin number ühe **_ROBOTSTXT_OBEY = True_** alla ja number kahe kohta, kus kommentaaris on **_DOWNLOADER MIDDLEWARES_** juba mainitud.
+Nüüd on meil vaja **_scrapy-proxy-pool_**'i õpetavalt **_Github_**'i lehelt kopeerida kaks asja meie **_settings.py_** faili. Asukoht ei mängi reaalsuses rolli. Viisakusest koodi ülesehituse vastu paigutaksin number ühe **_ROBOTSTXT_OBEY = True_** alla ja number kahe kohta, kus kommentaaris on **_DOWNLOADER MIDDLEWARES_** juba mainitud.
 
 Number 1:
 
