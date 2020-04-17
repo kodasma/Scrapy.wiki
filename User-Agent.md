@@ -42,4 +42,4 @@ Ja nüüd näeme, et asi töötab nii nagu peab.
 
 ***
 
-**Järgmiseks:** [Koorimine mitmelt lehelt]()
+**Järgmiseks:** [Koorimine mitmelt lehelt](https://github.com/kodasma/Scrapy/wiki/Koorimine-mitmelt-lehelt)
