@@ -24,14 +24,24 @@ Järgnevalt vali **_File_** menüüst **_New Project_** ja anna oma projektile n
 
 Vajuta **_Create_** ja ongi sinu projekt loodud.
 
-Edasi tuleb **_File_** menüüst valida **_Settings_**. Vasakult alammenüü **_Project: Scrapy_** alt valida **_Project Interpreter_**. Ja paremal üleval nurgas vajutada **+** märgi peale.
+### Edasi **_Scrapy_** teegi lisamiseks meie projekti on kaks võimalust.
 
-![](http://www.tlu.ee/~kodasma/baka/pildid/scr5.PNG)
+* Esimese puhul tuleb **_File_** menüüst valida **_Settings_**. Vasakult alammenüü **_Project: Scrapy_** alt valida **_Project Interpreter_**. Ja paremal üleval nurgas vajutada **+** märgi peale.
 
-Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy_** teek meie projekti installitud.
+   ![](http://www.tlu.ee/~kodasma/baka/pildid/scr5.PNG)
 
-![](http://www.tlu.ee/~kodasma/baka/pildid/scr6.PNG)
+   Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy_** teek meie projekti installitud.
 
-Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda.
+   ![](http://www.tlu.ee/~kodasma/baka/pildid/scr6.PNG)
+
+   Kui installimine on lõpule jõudnud, võid sätete aknad sulgeda.
+
+* Teise variandina tuleb avada terminal ning anda käsklus
+   ```python
+   pip install scrapy
+   ```
+   ![](http://www.tlu.ee/~kodasma/baka/pildid/x3.jpg)
+
+   Samuti läheb mõni hetk, aga Scrapy saab installitud.
 ***
 **Järgmiseks:** [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
