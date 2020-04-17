@@ -14,8 +14,6 @@
 
 * [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
 
-* [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent)
-
 * [Mitmelt lehelt koorimine](https://github.com/kodasma/Scrapy/wiki/Mitmelt-lehelt-koorimine)
 
 * [Andmete salvestamine MySQL'i](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine-MySQL'i)
