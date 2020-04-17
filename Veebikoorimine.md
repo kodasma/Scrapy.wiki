@@ -4,7 +4,7 @@
 
 Kuna andmed on üks tähtsamaid varasid, siis kasutatakse veebikoorimist sõltuvalt kontekstist väga laialdaselt. Näiteks kõikvõimalike veebilehtede otsingumootorid töötavad veebikoorimise näol.
 
-Teine levinud mõiste antud teema kohta on _web crawling_. Otsetõlkes võiks ta olla **_veebi roomamine_**. Andmekaitse ja infoturbe leksikon annab vasteks **_veebisorimine_**(https://akit.cyber.ee/term/9286-web-crawling). Olenevalt tõlkest tähendus jääb samaks. Kuna ämblik on üks põhiline loom, kes roomab(ingl. k. _crawl_) ja oma paljude koibadega justkui saaki(andmeid) enda poole tiriks, kujuneski veebikoorimise/-sorimise programmi nimeks ämblik(ingl. k. _spider_).
+Teine levinud mõiste antud teema kohta on _web crawling_. Otsetõlkes võiks ta olla **_veebi roomamine_**. Andmekaitse ja infoturbe leksikon annab vasteks **_veebisorimine_** (https://akit.cyber.ee/term/9286-web-crawling). Olenevalt tõlkest tähendus jääb samaks. Kuna ämblik on üks põhiline loom, kes roomab (ingl. k. _crawl_) ja oma paljude koibadega justkui saaki (andmeid) enda poole tiriks, kujuneski veebikoorimise/-sorimise programmi nimeks ämblik (ingl. k. _spider_).
 
 ## robots.txt
 
