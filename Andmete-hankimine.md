@@ -105,6 +105,8 @@ Kerides terminalis veidi ülespoole peaks pilt olema umbes selline:
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/e2.PNG)
 
+PS! Juhul, kui su programm ei tööta, ära karda. Sellest lähemalt kohe järgnevas peatükis.
+
 ***
 
-**Järgmiseks:** [Koorimine mitmelt lehelt](https://github.com/kodasma/Scrapy/wiki/Koorimine-mitmelt-lehelt).
+**Järgmiseks:** [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent).
