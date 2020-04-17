@@ -30,7 +30,7 @@ Järgnevalt avame meie loodud ühenduse tehes selle peal topeltkliki. Nüüd on 
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z6.png)
 
-Uue andmebaasi loomiseks tuleb veenduda, et asume vasakul ääres oleva **_Navigator_** sektsiooni **_Schemas_** lahtris. Parem klikk valgel taustal ja valime **_"Create Schema..."_**.
+Uue andmebaasi loomiseks tuleb veenduda, et asume vasakul ääres oleva **_Navigator_** sektsiooni **_Schemas_** lahtris/vahelehel. Parem klikk valgel taustal ja valime **_"Create Schema..."_**.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z7.png)
 
@@ -102,7 +102,7 @@ Esimesena teeme funktsiooni ühenduse loomise jaoks.
         self.curr = self.conn.cursor()
 ```
 
-Ühenduse loomiseks teeme funktsiooni **_self.conn_**, milles saab **_mysql.connector_** sisse **_host_**'i, **_user_**'i, **_passwd_**' ja **_database_**'i väärtused. Parooliks on **_MySQL_**'i installimisel sätestatud **_root_** kasutaja parool - antud juhul **_"bakascrapy"_** ning andmebaasiks on meie loodud andmebaas nimega **_"amazonbooks"_**.
+Funktsiooni _**create_connection()**_ sees loome muutuja **_self.conn_**, milles saab **_mysql.connector_** sisse **_host_**'i, **_user_**'i, **_passwd_**' ja **_database_**'i väärtused. Parooliks on **_MySQL_**'i installimisel sätestatud **_root_** kasutaja parool - antud juhul **_"bakascrapy"_** ning andmebaasiks on meie loodud andmebaas nimega **_"amazonbooks"_**.
 
 Teine muutuja **_self.curr_** teeb **_cursor()_** abil kindlaks, et ühendus luuakse kasutades teisi **_mysql.connector_** teegis olevaid funktsionaalsusi.
 
@@ -134,7 +134,7 @@ Puudu on veel funktsioon, mis võtab meie kooritud andmed ja need loodud tabelis
         self.conn.commit()
 ```
 
-Funktsioonis on jällegi klassikaline **_SQL_**'i väärtuste sisestamine tabelisse. Väärtused tulevad lihtsalt **_item_** massiivist vastavalt kohalt, mis on kantsulgudes sisse antud. Kantsulgudes olevad väärtused peavad olema samad, mis me oleme **_amazon_spider.py_** failis juba deklareerinud.
+Funktsioonis on jällegi klassikaline **_SQL_**'i väärtuste sisestamine tabelisse - antud juhul meie kooritud raamatu pealkiri, autor ja kaanepildi link. Väärtused tulevad **_item_** sõnastikust (ingl. k. dictionary) vastavalt kohalt, mis on kantsulgudes sisse antud. Kantsulgudes olevad võtmed peavad olema samad, mis me oleme **_amazon_spider.py_** failis juba deklareerinud.
 
 Ning lõpus andes **_commit()_** käskluse, kinnitame andmete tabelisse lisamise ja muudame sellega muutused nähtavaks ka teistele peale meie kasutaja.
 
