@@ -14,7 +14,7 @@
 
 * [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
 
-* [User-Agent]()
+* [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent)
 
 * [Koorimine mitmelt lehelt](https://github.com/kodasma/Scrapy/wiki/Koorimine-mitmelt-lehelt)
 
