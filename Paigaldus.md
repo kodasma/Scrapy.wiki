@@ -24,13 +24,13 @@ Järgnevalt vali **_File_** menüüst **_New Project_** ja anna oma projektile n
 
 Vajuta **_Create_** ja ongi sinu projekt loodud.
 
-### Edasi **_Scrapy_** teegi lisamiseks meie projekti on kaks võimalust.
+### Edasi **_Scrapy_** raamistiku lisamiseks meie projekti on kaks võimalust.
 
 * Esimese puhul tuleb **_File_** menüüst valida **_Settings_**. Vasakult alammenüü **_Project: Scrapy_** alt valida **_Project Interpreter_**. Ja paremal üleval nurgas vajutada **+** märgi peale.
 
    ![](http://www.tlu.ee/~kodasma/baka/pildid/scr5.PNG)
 
-   Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy_** teek meie projekti installitud.
+   Avanenud aknas kirjutada otsingulahtrisse **_Scrapy_** ning vasakul all nurgas vajutada **_Install Package_**. Võtab mõne hetke, aga sellega on **_Scrapy_** raamistik meie projekti installitud.
 
    ![](http://www.tlu.ee/~kodasma/baka/pildid/scr6.PNG)
 
