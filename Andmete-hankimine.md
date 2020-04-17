@@ -107,4 +107,4 @@ Kerides terminalis veidi ülespoole peaks pilt olema umbes selline:
 
 ***
 
-**Järgmiseks:** [Koorimine mitmelt lehelt]().
+**Järgmiseks:** [Koorimine mitmelt lehelt](https://github.com/kodasma/Scrapy/wiki/Koorimine-mitmelt-lehelt).
