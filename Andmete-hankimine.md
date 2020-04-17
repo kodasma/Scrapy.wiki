@@ -20,7 +20,7 @@ Liigume meie _**amazon_spider.py**_ faili ja importime _**items.py**_ failist _*
 from ..items import AmazonItem
 ```
 
-Ja **_parse_** meetodi sees deklareerime **_items_** muutuja, millele anname väärtuseks **_AmazonItem_** klassi instantsi.
+Ja **_parse()_** meetodi sees deklareerime **_items_** objekti, mis on klassi **_AmazonItem_** isend (ingl. k. _instance_).
 
 ```python
 items = AmazonItem()
@@ -30,7 +30,9 @@ items = AmazonItem()
 
 ***
 
-Nüüd liigume lõpuks meie andmete koorimise juurde. Selleks peame _**css selektorite**_ abil deklareerima iga soovitud asja kohta muutuja. Esimeseks võtame pealkirja. Meil on vaja kätte saada pealkirja klass **_html_**'s. Selle jaoks tuleb mängu _**SelectorGadget**_. _**SelectorGadget**_ on **_Chrome_**'i laiendus, mille abil saab lihtsalt kätte **_html_**-i atribuudid **_css_** selektorile sobibval kujul. Laienduse lisamiseks ei ole vaja teha muud, kui trükkida **_Google_**'sse **_"selectorgadget"_**, avada esimene link ja vajutada nupul **_"Lisa Chrome'i"_**.
+Nüüd liigume lõpuks meie andmete koorimise juurde. Selleks peame _**CSS**_ selektorite abil deklareerima iga soovitud asja kohta muutuja. Esimeseks võtame pealkirja. Meil on vaja kätte saada pealkirja klass **_HTML_**'s. Kuna _**Amazon**_'s võib ühel _**HTML**_ elemendil olla kasvõi 5 erinevat klassi ja sa ei tea kus neid veel kasutatud on. Käsitsi läbi otsides võtaks see ilmselgelt liiga kaua ja ei saa kindel olla, et midagi kahe silma vahele ei jäänud.
+
+Selle jaoks tuleb mängu _**SelectorGadget**_. _**SelectorGadget**_ on **_Chrome_**'i laiendus, mille abil saab lihtsalt kätte **_HTML_**-i atribuudid **_CSS_** selektorile sobival kujul. Laienduse lisamiseks ei ole vaja teha muud, kui trükkida **_Google_**'sse **_"selectorgadget"_**, avada esimene link ja vajutada nupul **_"Lisa Chrome'i"_**.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/q8.PNG)
 
@@ -60,8 +62,9 @@ Meie **_amazon_spider.py_** faili **_parse_** funktsiooni kirjutatav kood peaks 
  product_name = response.css('.s-access-title::text').extract()
 ```
 
-Deklareerime muutuja **_product_name_** ja anname talle väärtuseks **_css_** selektori, mille sulgudes on **_Amazon_**'i lehe all ääres olevast lahtrist kopeeritud rida. Kuna soovime kätte saada selles elemendis olevat teksti, on lõppu lisatud **_::text_**.
-Järgmiseks tuleb täpselt sama korrata autori ja kaanepildi lingiga. Tuleb tähele panna, et kuna autori **_GadgetSelector_**'ga saadud reas on mitu klassi, siis peab **_::text_** attribuudi eraldama punktiga ning kirjutama ta eelnevale sulule järgi eraldi selektorina:
+Deklareerime muutuja **_product_name_** ja anname talle väärtuseks _**response**_ objekti **_CSS_** selektoriga, mille sulgudes on **_Amazon_**'i lehe all ääres olevast lahtrist kopeeritud rida. Kuna soovime kätte saada selles elemendis olevat teksti, on lõppu lisatud **_::text_**. Viimaks tuleb lõppu andmete eraldamiseks _**extract()**_. Siinkohal ei ole vahet, kas kasutada _**extract()**_ või _**.getall()**_, sest mõlemad teevad täpselt sama asja. Sama lugu _**.extract_first()**_ ja _**.get()**_ puhul - tulemus on täpselt sama, olenemata kumba kasutad. Antud _**.get()**_ variandid on lihtsalt uuemad ja loodetavasti paremini mõistetavad variandid _**.extract()**_'st.
+
+Järgmiseks tuleb täpselt sama korrata autori ja kaanepildi lingiga. Tuleb tähele panna, et kuna autori **_GadgetSelector_**'ga saadud reas on mitu klassi, siis peab **_::text_** pseudo-elemendi eraldama punktiga ning kirjutama ta eelnevale sulule järgi eraldi selektorina:
 
 ```python
 product_author = response.css('.a-color-secondary .a-text-normal').css('::text').extract()
