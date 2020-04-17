@@ -20,7 +20,7 @@ class QuotesSpider(scrapy.Spider):
 
 ### Mis siis täpselt koodis toimub?
 
-Peale **_scrapy_** teegi importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse argumendina **_scrapy.Spider_**. Tähendab see seda, et **_QuotesSpider_** päritakse (ingl. k. _inherit_) klassist _**Spider**_, mis on **_scrapy_** teegis kirjeldatud. Tema ülesandeks ei ole midagi muud, kui saata taotlusi listi **_start_urls_** sisse antud lehekülgedelt ja käivitada meetod **_parse()_**. Selle järgi programm teab, et hakkame looma oma ämblikku ja läheb veebikoorimiseks.
+Peale **_scrapy_** raamistiku importimist luuakse klass nimega **_QuotesSpider_** ja sellele antakse sisse argumendina **_scrapy.Spider_**. Tähendab see seda, et **_QuotesSpider_** päritakse (ingl. k. _inherit_) klassist _**Spider**_, mis on **_scrapy_** raamistikus kirjeldatud. Tema ülesandeks ei ole midagi muud, kui saata taotlusi listi **_start_urls_** sisse antud lehekülgedelt ja käivitada meetod **_parse()_**. Selle järgi programm teab, et hakkame looma oma ämblikku ja läheb veebikoorimiseks.
 
 ````python
 import scrapy
