@@ -224,4 +224,4 @@ Sellega olema lõpuks jõudnud nii kaugele, et saame ilusti kätte esimese kümn
 
 ***
 
-**Järgmiseks:** [Andmete aslvestamine MySQL'i](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine-MySQL'i)
+**Järgmiseks:** [Andmete aslvestamine](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine)
