@@ -61,7 +61,13 @@ Funktsiooni sees on **_for_**-tsükkel, tagastamaks kõik tsitaadid, mis lehel o
 ```python
         for quote in response.css('div.quote'):
 ```
-_**For**_-tsükli sees tagastatakse _**yield**_ käsuga autor ja tema lausutud tekst. Autori puhul võite näha kuidas suundutakse **_div_**-i sees omakorda **_author_** klassiga **_small_** elemendi sisse. Teksti puhul **_span_** elemendi sisse, mille klassiks on **_text_**. _**CSS**_ selektori lõppu lisatakse pseudoelement _**::text**_ määramaks, et soovime tagasi saada teksti, mitte _**HTML**_ ja _**CSS**_ märgendeid. Et reaalselt lehelt tekstilisi andmeid välja võtta tuleb lisada **_CSS_** selektori sulu lõppu selektori meetod **_.get()_**. Meetod _**.get()**_ tagastab üksiku, esimese elemendi. 
+_**For**_-tsükli sees tagastatakse _**yield**_ käsuga autor ja tema lausutud tekst. Autori nime leidmiseks suundutakse **_div_**-i sees omakorda **_author_** klassiga **_small_** elemendi sisse. 
+![](http://www.tlu.ee/~kodasma/baka/pildid/x1.jpg)
+
+Teksti leiame **_span_** elemendi seest, mille klassiks on **_text_**.
+![](http://www.tlu.ee/~kodasma/baka/pildid/x2.jpg)
+
+_**CSS**_ selektori lõppu lisatakse pseudoelement _**::text**_ määramaks, et soovime tagasi saada teksti, mitte _**HTML**_ ja _**CSS**_ märgendeid. Et reaalselt lehelt tekstilisi andmeid välja võtta tuleb lisada **_CSS_** selektori sulu lõppu selektori meetod **_.get()_**. Meetod _**.get()**_ tagastab üksiku, esimese elemendi. 
 ```python
             yield {
                 'author': quote.css('small.author::text').get(),
