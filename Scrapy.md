@@ -43,7 +43,7 @@ Enne kui liigume edasi, tuleb selgeks teha, mille järgi **_Scrapy_** veebilehel
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/divquote.PNG)
 
-Eelneval kuvatõmmisel võime näha, et iga tsitaadi, autori ja märksõnade jaoks on oma _**< div >**_ element klassiga **_quote_**. _**CSS**_ selektoris kirjutatakse esmalt _**HTML**_ element, mille seest me infot soovime saada ning seejärel eraldatakse punktiga tema klassi nimetus.
+Eelneval kuvatõmmisel võime näha, et iga tsitaadi kohta koos tema andmetega on oma _**< div >**_ element klassiga **_quote_**. _**CSS**_ selektoris kirjutatakse esmalt _**HTML**_ element, mille seest me infot soovime saada ning seejärel eraldatakse punktiga tema klassi nimetus.
 ```python
 ('div.quote')
 ```
@@ -51,6 +51,7 @@ Nüüd info kättesaamiseks peab _**CSS**_ selektori ette lisama ka _**scrapy**_
 ```python
 response.css('div.quote')
 ```
+Veelkord sõnadesse ümberkirjutatult - leitakse vaste **_< div >_** elemendist, mille klassiks on _**quote**_.
 ***
 
 Meie koodi teises pooles on vaikimisi tagasikutse (ingl. k. _callback_) meetod **_parse()_**, millele antakse argumendina sisse **_response_** objekt. 
