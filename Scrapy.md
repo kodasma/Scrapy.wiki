@@ -1,5 +1,7 @@
 _Scrapy_ on tasuta ja avatud lähtekoodiga _Python_'i veebiraamistik. See võimaldab saata taotlusi veebilehtedele ja vajalikud andmed läbi **HTML**-koodi eraldada. Et asjast paremini aru saada, on näitena toodud kõige lihtsam **Scrapy ämblik** ehk veebikoorimise programm. Eesmärgiks on _Scrapy_ loojate poolt tekitatud kuulsate ütlustega veebilehelt http://quotes.toscrape.com andmeid kätte saada. Programm koorib autori ja tema tsitaadi kõikidelt lehekülgedelt, kus infot on.
 
+<a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
+
 ````python
 import scrapy
 
