@@ -1,7 +1,11 @@
 Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad elemendid. Kui projekti loomise käigus on mõne elemendi kasutamise eesmärk selgusetuks jäänud või ununenud, saab kõrvalolevast menüüst alati siia lehele naaseda.
 
 ## css selektorid
+```python
+response.css('div.quote')
+```
 
+Veebi lehelt väärtuste kätte saamiseks. HTML lehelt tuleb leida soovitava väärtuse element ja selle klass, ning response.css meetodi sulgudesse kirjutada. Esimesena element ning järgi eraldatakse punktiga tema klass. Juhul kui on unikaalne klass ei pea elementi ette kirjutama.
 
 ## .get() ja .getall()
 **.get()** on meetod, mis tagastab üksiku esimese tekstilise väärtuse
@@ -13,7 +17,7 @@ Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad 
 
 **.extract()** on vanem meetod, mis tagastab kõik tekstilised väärtused listist
 
-## Andmekonveier ehk Item Pipeline (pipelines.py)
+## andmekonveier ehk Item Pipeline (pipelines.py)
 **_Pipeline_** on meetod, kus kooritud andmeid töödeldakse. Kui **_pipeline_** saab andmed sisse tehakse üks järgnevatest otsustest:
 * Töödeldakse andmeid edasi
 * Visatakse andmed pipeline'st välja
