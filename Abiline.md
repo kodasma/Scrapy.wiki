@@ -25,6 +25,12 @@ Luuakse ämbliku kooritud andmete jaoks ajutised konteinerid.
 ```python
 product_name = scrapy.Field()
 ```
+Järgnevalt amazon_spider.py failis parse() meetodi sees deklareeritakse items objekt, mis on klassi AmazonItem isend (ingl. k. instance).
+```python
+items = AmazonItem()
+```
+Klass AmazonItem on items.py failis asuv klass, mille sisse ajutised konteinerid lõime.
+
 Hiljem amazon_spider.py failis parse() meetodis eraldatakse veebilehelt väärtus.
 ```python
 product_name = book.css('.s-access-title::text').extract()
