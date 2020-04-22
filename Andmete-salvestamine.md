@@ -54,17 +54,6 @@ Enne kui jõuame meie andmete salvestamiseni, peame rääkima failipuus asuvast 
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z1.png)
 
-**_Pipeline_** on meetod, kus kooritud andmeid töödeldakse. Kui **_pipeline_** saab andmed sisse tehakse üks järgnevatest otsustest:
-* Töödeldakse andmeid edasi
-* Visatakse andmed pipeline'st välja
-* Lõpetatakse andmete töötlemine
-
-**_Pipeline_**'i kasutatakse järgnevatel eesmärkidel:
-* Kontrollimaks, et ei oleks korduvaid andmeid
-* Kontrollimaks, kas on olemas kõik vajalikud väljad
-* Andmete andmebaasi salvestamiseks
-* HTML andmete puhastamiseks
-
 Nagu juba räägitud, meie hakkame andmeid andmebaasi salvestama. Selleks, et **_pipeline_**'i kasutada saaks peame selle ka **_settings.py_** failist lubama. Failis on selle jaoks vajalikud read olemas, tuleb lihtsalt need kommentaarist välja tuua.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z2.png)
