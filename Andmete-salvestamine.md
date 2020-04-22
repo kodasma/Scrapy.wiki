@@ -50,11 +50,7 @@ Peale seda **_Finish_**.
 
 ***
 
-Enne kui jõuame meie andmete salvestamiseni, peame rääkima failipuus asuvast failist nimega **_pipelines.py_**.
-
-![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z1.png)
-
-Nagu juba räägitud, meie hakkame andmeid andmebaasi salvestama. Selleks, et **_pipeline_**'i kasutada saaks peame selle ka **_settings.py_** failist lubama. Failis on selle jaoks vajalikud read olemas, tuleb lihtsalt need kommentaarist välja tuua.
+Nagu juba räägitud, meie hakkame andmeid andmebaasi salvestama. Selleks, et andmekonveierit ehk **_pipeline_**'i kasutada, peame selle ka **_settings.py_** failist lubama. Failis on selle jaoks vajalikud read olemas, tuleb lihtsalt need kommentaarist välja tuua.
 
 ![](http://www.tlu.ee/~kodasma/baka/pildid/salvestamine/z2.png)
 
