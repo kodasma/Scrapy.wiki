@@ -1,4 +1,16 @@
 Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad elemendid. Kui projekti loomise käigus on mõne elemendi kasutamise eesmärk selgusetuks jäänud või ununenud, saab kõrvalolevast menüüst alati siia lehele naaseda.
 
+## Item pipeline (pipeline.py)
+**_Pipeline_** on meetod, kus kooritud andmeid töödeldakse. Kui **_pipeline_** saab andmed sisse tehakse üks järgnevatest otsustest:
+* Töödeldakse andmeid edasi
+* Visatakse andmed pipeline'st välja
+* Lõpetatakse andmete töötlemine
+
+**_Pipeline_**'i kasutatakse järgnevatel eesmärkidel:
+* Kontrollimaks, et ei oleks korduvaid andmeid
+* Kontrollimaks, kas on olemas kõik vajalikud väljad
+* Andmete andmebaasi salvestamiseks
+* HTML andmete puhastamiseks
+
 ***
 **Järgmiseks:** [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Paigaldus)
