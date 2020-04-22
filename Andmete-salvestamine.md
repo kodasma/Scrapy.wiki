@@ -103,7 +103,7 @@ Edasi on meil vaja luua funktsioon tabeli loomiseks, mille sisse lähevad meie k
                         )""")
 ```
 
-Funktsiooni sees esimesel real kontrollime, kas sellise nimega tabel on juba olemas. Kui on, siis kustutame selle ära. Seda selleks, et muidu õnnestuks meie programmi sellisel viisil ainult esimene kord antud tabeli loomine.
+Funktsiooni sees esimesel real kontrollime, kas sellise nimega tabel on juba olemas. Kui on, siis kustutame selle ära. Seda selleks, et muidu saaks me oma programmi käivitada ainult ühe korra. Ülejäänud kordadel antakse meile error, et selline tabel on juba olemas.
 
 Teisel real on klassikaline **_SQL_** tabeli loomine. Tulpadeks raamatu pealkiri **_(title)_**, raamatu autor **_(author)_** ja kaanepildilink **_(imagelink)_**.
 
@@ -119,7 +119,7 @@ Puudu on veel funktsioon, mis võtab meie kooritud andmed ja need loodud tabelis
         self.conn.commit()
 ```
 
-Funktsioonis on jällegi klassikaline **_SQL_**'i väärtuste sisestamine tabelisse - antud juhul meie kooritud raamatu pealkiri, autor ja kaanepildi link. Väärtused tulevad **_item_** sõnastikust (ingl. k. dictionary) vastavalt kohalt, mis on kantsulgudes sisse antud. Kantsulgudes olevad võtmed peavad olema samad, mis me oleme **_amazon_spider.py_** failis juba deklareerinud.
+Funktsioonis on jällegi klassikaline **_SQL_**'i väärtuste sisestamine tabelisse - antud juhul meie kooritud raamatu pealkiri, autor ja kaanepildi link. Väärtused tulevad **_item_** sõnastikust (ingl. k. dictionary) vastavalt kohalt, mis on võtmetena sisse antud. Kantsulgudes olevad võtmed peavad olema samad, mis me oleme **_amazon_spider.py_** failis juba deklareerinud.
 
 Ning lõpus andes **_commit()_** käskluse, kinnitame andmete tabelisse lisamise ja muudame sellega muutused nähtavaks ka teistele peale meie kasutaja.
 
