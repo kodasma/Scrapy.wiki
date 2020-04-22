@@ -1,6 +1,6 @@
 Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad elemendid. Kui projekti loomise käigus on mõne elemendi kasutamise eesmärk selgusetuks jäänud või ununenud, saab kõrvalolevast menüüst alati siia lehele naaseda.
 
-## Item pipeline (pipeline.py)
+## Item Pipeline (pipeline.py)
 **_Pipeline_** on meetod, kus kooritud andmeid töödeldakse. Kui **_pipeline_** saab andmed sisse tehakse üks järgnevatest otsustest:
 * Töödeldakse andmeid edasi
 * Visatakse andmed pipeline'st välja
