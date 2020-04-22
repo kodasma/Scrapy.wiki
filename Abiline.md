@@ -12,5 +12,7 @@ Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad 
 * Andmete andmebaasi salvestamiseks
 * HTML andmete puhastamiseks
 
+Meie projektis kasutatakse andmekonveierit just andmete andmebaasi salvestamiseks.
+
 ***
 **Järgmiseks:** [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Paigaldus)
