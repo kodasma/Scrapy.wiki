@@ -95,4 +95,4 @@ class QuotesSpider(scrapy.Spider):
 ````
 ***
 
-**Järgmiseks:** [Paigaldus](https://github.com/kodasma/Scrapy/wiki/Paigaldus)
+**Järgmiseks:** [Abiline](https://github.com/kodasma/Scrapy/wiki/Abiline)
