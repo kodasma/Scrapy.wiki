@@ -1,4 +1,4 @@
-Siin lehel on välja toodud ja lahti seletatud kõik meie projektis kasutatavad elemendid. Kui projekti loomise käigus on mõne elemendi kasutamise eesmärk selgusetuks jäänud või ununenud, saab kõrvalolevast menüüst alati siia lehele naaseda.
+Siin lehel on välja toodud ja lahti seletatud meie projektis kasutatavad olulisemad ja võib-olla kõige rohkem küsimusi tekitavad elemendid. Kui projekti loomise käigus on mõne elemendi kasutamise eesmärk selgusetuks jäänud või ununenud, saab kõrvalolevast menüüst alati siia lehele naaseda.
 
 ## 1. css selektorid
 ```python
