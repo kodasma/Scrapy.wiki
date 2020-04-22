@@ -89,7 +89,7 @@ Esimesena teeme funktsiooni ühenduse loomise jaoks.
 
 Funktsiooni _**create_connection()**_ sees loome muutuja **_self.conn_**, milles saab **_mysql.connector_** sisse **_host_**'i, **_user_**'i, **_passwd_**' ja **_database_**'i väärtused. Parooliks on **_MySQL_**'i installimisel sätestatud **_root_** kasutaja parool - antud juhul **_"bakascrapy"_** ning andmebaasiks on meie loodud andmebaas nimega **_"amazonbooks"_**.
 
-Teine muutuja **_self.curr_** teeb **_cursor()_** abil kindlaks, et ühendus luuakse kasutades teisi **_mysql.connector_** teegis olevaid funktsionaalsusi.
+Teine muutuja **_self.curr_** teeb **_cursor()_** meetodi abil kindlaks, et ühendus luuakse kasutades selleks teisi **_mysql.connector_** teegis olevaid funktsionaalsusi.
 
 Edasi on meil vaja luua funktsioon tabeli loomiseks, mille sisse lähevad meie kooritud andmed.
 
