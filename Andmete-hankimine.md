@@ -109,4 +109,4 @@ PS! Juhul, kui su programm ei tööta, ära karda. Sellest lähemalt kohe järgn
 
 ***
 
-**Järgmiseks:** [User-Agent](https://github.com/kodasma/Scrapy/wiki/User-Agent).
+**Järgmiseks:** [Kasutajaagent](https://github.com/kodasma/Scrapy/wiki/Kasutajaagent).
