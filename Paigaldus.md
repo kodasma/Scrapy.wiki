@@ -6,7 +6,7 @@ https://www.python.org/downloads/
 
 ## PyCharm
 
-Meelepäraseks vahendiks meie veebikoorja loomisel valisin ma **_Pycharm_**'i. Põhjuseks võimalusterohkus, kergesti mõistetavus ja tasuta **_community_** versioon.
+Meelepäraseks vahendiks meie veebikoorija loomisel valisin ma **_Pycharm_**'i. Põhjuseks võimalusterohkus, kergesti mõistetavus ja tasuta **_community_** versioon.
 
 https://www.jetbrains.com/pycharm/download/#section=windows
 
