@@ -223,5 +223,6 @@ class AmazonSpiderSpider(scrapy.Spider):
 Sellega olema lõpuks jõudnud nii kaugele, et saame ilusti kätte esimese kümne lehe raamatute pealkirjad, autorid ja kaanepildi lingid.
 
 ***
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20User-Agent)
 
 **Järgmiseks:** [Andmete aslvestamine](https://github.com/kodasma/Scrapy/wiki/Andmete-salvestamine)
