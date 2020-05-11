@@ -41,4 +41,6 @@ https://www.amazon.com/b/ref=audible_BHP?ie=UTF8&node=18145289011&pf_rd_m=ATVPDK
 ![](http://www.tlu.ee/~kodasma/baka/pildid/w3.PNG)
 
 ***
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20Andmete%20hankimine)
+
 **Järgmiseks:** [Andmete hankimine](https://github.com/kodasma/Scrapy/wiki/Andmete-hankimine)
