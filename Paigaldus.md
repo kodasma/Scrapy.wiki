@@ -44,4 +44,6 @@ Vajuta **_Create_** ja ongi sinu projekt loodud.
 
    Samuti läheb mõni hetk, aga Scrapy saab installitud.
 ***
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20Koorija%20loomine)
+
 **Järgmiseks:** [Koorija loomine](https://github.com/kodasma/Scrapy/wiki/Koorija-loomine)
