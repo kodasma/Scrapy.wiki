@@ -108,5 +108,6 @@ Kerides terminalis veidi ülespoole peaks pilt olema umbes selline:
 PS! Juhul, kui su programm ei tööta, ära karda. Sellest lähemalt kohe järgnevas peatükis.
 
 ***
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20Andmete%20hankimine)
 
 **Järgmiseks:** [Kasutajaagent](https://github.com/kodasma/Scrapy/wiki/Kasutajaagent).
