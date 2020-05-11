@@ -41,5 +41,6 @@ Ja nüüd näeme, et asi töötab nii nagu peab.
 ![](http://www.tlu.ee/~kodasma/baka/pildid/e2.PNG)
 
 ***
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20Paigaldus)
 
 **Järgmiseks:** [Koorimine mitmelt lehelt](https://github.com/kodasma/Scrapy/wiki/Koorimine-mitmelt-lehelt)
