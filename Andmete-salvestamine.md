@@ -148,3 +148,5 @@ Paneme meie programmi käima ja laseme tal lõpuni töötada. Nüüd võtame lah
 ***
 
 ### Sellega oleme enda eesmärgi saavutanud - õnnestus koorida Amazoni lehelt esimese kümne lehe audioraamatud ning need MySQL andmebaasi salvestada.
+
+**Tervikliku koodiseisu selle peatüki lõpuks leiad siit:** [Koodiseis](https://github.com/kodasma/Scrapy/tree/master/Scrapy%20-%20Koorimine%20mitmelt%20lehelt)
